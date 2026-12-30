@@ -35,7 +35,9 @@
                 {% assign coauthor_count = coauthor_count | plus: 1 %}
                 
                 {% if coauthors != "" %}
-                  {% if coauthor_count == total_coauthors %}
+                  {% if total_coauthors == 2 %}
+                    {% assign coauthors = coauthors | append: " and " %}
+                  {% elsif coauthor_count == total_coauthors %}
                     {% assign coauthors = coauthors | append: ", and " %}
                   {% else %}
                     {% assign coauthors = coauthors | append: ", " %}

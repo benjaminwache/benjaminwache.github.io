@@ -52,6 +52,7 @@ exclude:
   - README_zh_Hans.md
   - README_zh_Hant.md
   - README_de.md
+  - OLD.md
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
