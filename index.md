@@ -20,3 +20,7 @@ layout: homepage
 {% comment %}{% include_relative _includes/working.md %}{% endcomment %}
 
 {% include_relative _includes/policy.md %}
+
+<h2 id="projects" style="margin: 2px 0px 15px;">Projects</h2>
+
+I run [ResearchCal](https://researchcal.com/economics/), a personal project that collects conferences, calls for papers and submission deadlines in economics and other fields. Each event links to its official page, and you can add the deadlines to the calendar you already use.
